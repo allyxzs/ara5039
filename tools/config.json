@@ -1,0 +1,33 @@
+{
+ "n": 5039,
+ "name": "Storyboards Curator",
+ "function": "storyboards curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#ff9770",
+ "layout": "reel",
+ "port": 50390,
+ "defaults": [
+  44.0,
+  11.0,
+  2.0,
+  8.0
+ ],
+ "result": [
+  33.0,
+  4.12,
+  27.0,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (storyboard boards)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"20\" y=\"26\" width=\"36\" height=\"28\" rx=\"4\" fill=\"none\" stroke=\"#ff9770\" stroke-width=\"5\"/><rect x=\"64\" y=\"26\" width=\"36\" height=\"28\" rx=\"4\" fill=\"#ff9770\" opacity=\"0.35\"/><rect x=\"20\" y=\"62\" width=\"36\" height=\"28\" rx=\"4\" fill=\"#ff9770\" opacity=\"0.35\"/><rect x=\"64\" y=\"62\" width=\"36\" height=\"28\" rx=\"4\" fill=\"none\" stroke=\"#ff9770\" stroke-width=\"5\"/><path d=\"M56 40 h8 M38 54 v8 M82 54 v8\" stroke=\"#ff9770\" stroke-width=\"5\"/></svg>"
+}
